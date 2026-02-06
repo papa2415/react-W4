@@ -36,7 +36,7 @@ function ProductModal({ modalType, templateData, closeModal, getProducts }) {
         origin_price: Number(templateModalData.origin_price),
         price: Number(templateModalData.price),
         is_enabled: templateModalData.is_enabled ? 1 : 0,
-        imageUrl: [...templateModalData.imagesUrl.filter((url) => url !== "")],
+        imagesUrl: [...templateModalData.imagesUrl.filter((url) => url !== "")],
       },
     };
     try {
